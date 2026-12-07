@@ -1,4 +1,4 @@
-# EnhanceCenter — paper reproduction package (MOT17 half-val)
+# EnhanceCenter
 
 Code to reproduce the MOT17 half-val result of
 *EnhanceCenter: Elevating Point-Based Tracking with Rich Feature Representation* (Table 5).
