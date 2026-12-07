@@ -1,0 +1,12 @@
+# model weights are not tracked (see README)
+models/*
+!models/.keep
+# datasets and experiment outputs
+data/*
+!data/.keep
+exp/
+# python / build artifacts
+__pycache__/
+*.pyc
+*.so
+build/
